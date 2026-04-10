@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovelVerse | Leitura de Web Novels</title>
+
+    <!-- ICONS + FONT -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="imgs/Logo mágico de NovelVerse.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">NOVEL<span class="text-gradient">VERSE</span></div>
+
+            <nav class="menu">
+                <a href="#" class="active">Início</a>
+                <a href="#">Biblioteca</a>
+                <a href="#">Ranking</a>
+                <a href="#">Fórum</a>
+            </nav>
+
+            <div class="nav-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Buscar novel...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+                <button class="btn-publish">
+                    <i class="fa-solid fa-pen-nib"></i> Publicar
+                </button>
+
+                <div class="user-avatar">
+                    <img src="https://ui-avatars.com/api/?name=Leitor&background=8b5cf6&color=fff">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="badge pulse">NOVO CAPÍTULO</span>
+
+                <!-- IMPORTANTE -->
+                <h1 data-title="a vingança de uma espadachin">
+                    a vingança de uma <span class="text-gradient">espadachin</span>
+                </h1>
+
+                <p>
+                    Uma jornada de vingança começa após a perda de tudo. Emilia busca poder para enfrentar seu destino.
+                </p>
+
+                <div class="hero-btns">
+                    <button class="btn-primary" id="btnHeroRead">
+                        <i class="fa-solid fa-book-open"></i> Ler Agora
+                    </button>
+
+                    <button class="btn-secondary">
+                        <i class="fa-regular fa-bookmark"></i> Salvar
+                    </button>
+                </div>
+            </div>
+        </section>
+
+       
+<!-- POPULARES -->
+<section class="section-title">
+    <h2><i class="fa-solid fa-fire text-gradient"></i> Populares da Semana</h2>
+</section>
+
+<div class="novel-grid" id="novelGrid">
+
+    <div class="novel-card" data-title="Shadow Slave">
+        <div class="card-img">
+            <img src="imgs/romance.jpg">
+        </div>
+        <div class="card-info">
+            <h3>Shadow Slave</h3>
+            <p>Drama, Mistério</p>
+        </div>
+    </div>
+
+    <div class="novel-card" data-title="ruptura">
+        <div class="card-img">
+            <img src="anime11.png">
+        </div>
+        <div class="card-info">
+            <h3>ruptura </h3>
+            <p>Magia, Reencarnação</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- ROMANCE -->
+<section class="section-title">
+    <h2>❤️ Romance</h2>
+</section>
+
+<div class="novel-grid">
+
+    <div class="novel-card" data-title="Love Beyond Time">
+        <div class="card-img">
+            <img src="imgs/romance1.webp">
+        </div>
+        <div class="card-info">
+            <h3>Love Beyond Time</h3>
+            <p>Romance, Drama</p>
+        </div>
+    </div>
+
+    <div class="novel-card" data-title="Broken Dreams">
+        <div class="card-img">
+            <img src="imgs/romance2.jpg">
+        </div>
+        <div class="card-info">
+            <h3>Broken Dreams</h3>
+            <p>Drama, Romance</p>
+        </div>
+    </div>
+</div>
+
+<!-- AÇÃO -->
+<section class="section-title">
+    <h2>⚔️ Ação</h2>
+</section>
+
+<div class="novel-grid">
+    <div class="novel-card" data-title="a vingança de uma espadachin">
+        <div class="card-img">
+            <img src="anime.jpg">
+        </div>
+        <div class="card-info">
+            <h3>blade works</h3>
+            <p>Ação, Fantasia</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- FANTASIA -->
+<section class="section-title">
+    <h2>🧙 Fantasia</h2>
+</section>
+
+<div class="novel-grid">
+
+    <div class="novel-card" data-title="Magic Kingdom Rise">
+        <div class="card-img">
+            <img src="imgs/alice.webp">
+        </div>
+        <div class="card-info">
+            <h3>Magic Kingdom Rise</h3>
+            <p>Fantasia</p>
+        </div>
+    </div>
+
+</div>
+       
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+                    <div class="logo">NOVEL<span class="text-gradient">VERSE</span></div>
+                    <p>Sua plataforma definitiva para ler, criar e compartilhar web novels incríveis.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Links Úteis</h4>
+                    <a href="#">Sobre Nós</a>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Privacidade</a>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Siga-nos</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-discord"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/vinicim037/"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 NovelVerse. Todos os direitos reservados.
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- LEITOR -->
+    <div class="reader-modal" id="reader">
+
+        <div class="reader-box">
+
+            <div class="reader-header">
+                <p>Lendo: <strong id="readerTitle"></strong></p>
+                <button id="btnCloseReader">✕</button>
+            </div>
+
+            <div class="chapter-content" id="chapterContent"></div>
+
+            <div class="reader-controls">
+                <button id="prevChap">⬅</button>
+                <span>Capítulo <b id="readerChap">1</b></span>
+                <button id="nextChap">➡</button>
+            </div>
+
+        </div>
+
+    </div>
+<!-- PAGINA DA NOVEL -->
+<div class="novel-page" id="novelPage">
+
+    <div class="novel-box">
+
+        <button id="closeNovelPage">✕</button>
+
+        <h1 id="novelTitle"></h1>
+
+        <div id="chapterList"></div>
+
+    </div>
+
+</div>
+    <script src="script.js"></script>
+
+</body>
+</html>
